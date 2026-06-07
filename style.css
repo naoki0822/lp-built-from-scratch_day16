@@ -1,0 +1,365 @@
+@charset "utf-8";
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  max-width: 1100px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.text {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+}
+
+.header_inner {
+  padding-left: 190px;
+}
+
+.header_logo {
+  padding-top: 30px;
+}
+
+.header_logo a {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.fv {
+  padding: 120px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  text-align: center;
+}
+
+.fv h1 {
+  font-size: 48px;
+}
+
+.fv p {
+  font-size: 40px;
+  line-height: 1.7;
+}
+
+
+.fv .fv_btn a {
+  font-size: 24px;
+  background-color: transparent;
+  border: 1px solid #000;
+  padding: 11px 31px;
+  border-radius: 10px;
+}
+
+.fv .fv_btn a:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.fv_trust {
+  width: 182px;
+  height: 124px;
+  background-color: #A1ECA6;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+.fv_trust h3 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.fv_trust p {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.header_img img {
+  width: 600px;
+  height: auto;
+}
+
+/* 共感 */
+
+.empathy {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.empathy .container .text {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.empathy h2 {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.empathy ul {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.empathy ul li {
+  font-size: 32px;
+}
+
+.empathy ul li:before {
+  content: "✅";
+  margin-right: 8px;
+}
+
+/* 解決策 */
+
+.solution {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.solution h2 {
+  margin-bottom: 100px;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.solution ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.solution ul li {
+  padding: 20px 10px;
+  background-color: #A1ECA6;
+}
+
+.solution ul li h3 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.solution ul li img {
+  width: 300px;
+}
+
+/* 信頼 */
+
+.trust {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.trust h2 {
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 120px;
+}
+
+.trust ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.trust ul li {
+  width: 350px;
+  height: 350px;
+  background-color: #A1ECA6;
+  border-radius: 350px;
+}
+
+.trust ul li h3 {
+  margin: 100px auto 24px auto; 
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.trust ul li p {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+/* 詳細 */
+
+.detail {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.detail h2 {
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 100px;
+}
+ 
+.detail .detail_flow ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+  row-gap: 160px;
+}
+
+.detail .detail_flow ul li {
+  font-size: 24px;
+  font-weight: 400px;
+  background-color: #A1ECA6;
+  padding: 11px 20px;
+  margin: 0 auto;
+}
+
+/* CTA */
+
+.cta {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.cta .container .text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.cta h2 {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.cta p {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.cta .cta_btn a {
+  font-size: 32px;
+  background-color: transparent;
+  border: 1px solid #000;
+  padding: 11px 38px;
+  border-radius: 10px;
+}
+
+.cta .cta_btn a:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.cta .sentence {
+  font-size: 24px;
+}
+
+/* フッダー */
+
+footer {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.footer_logo {
+  padding-bottom: 60px;
+}
+
+.footer_logo a {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+footer ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 60px;
+}
+
+footer ul li {
+  font-size: 24px;
+}
+
+footer p {
+  font-size: 16px;
+}
+
+/* SP */
+
+@media screen and (max-width: 768px) {
+
+header {
+  flex-direction: column;
+  background-image: url(img/minh-pham-OtXADkUh3-I-unsplash.jpg);
+}
+
+.header_inner {
+  padding-left: 0px;
+}
+
+.header_img img {
+  display: none;
+}
+
+.solution ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.trust ul {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.detail .detail_flow ul {
+  display: flex;
+  flex-direction: column;
+}
+
+footer ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
